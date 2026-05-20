@@ -206,8 +206,7 @@ http://localhost:5000
 ---
 
 ## Author
-
-Aryan Verma
+NEHA KUSHWAHA
 
 GitHub:
 (https://github.com/nehakushwaha6/task-flow)
