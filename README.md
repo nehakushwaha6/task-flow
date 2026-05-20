@@ -152,7 +152,7 @@ The project is deployed on Railway cloud platform and connected with MongoDB Atl
 
 1. Clone the Repository
 
-git clone https://github.com/Aaru0012/Task-flow
+git clone (https://github.com/nehakushwaha6/task-flow)
 2. Navigate to Project Folder
 
 cd team-task-manager
@@ -210,6 +210,6 @@ http://localhost:5000
 Aryan Verma
 
 GitHub:
-https://github.com/Aaru0012
+(https://github.com/nehakushwaha6/task-flow)
 Live Project Link:
 https://team-task-manager-production-bdf5.up.railway.app/auth/login
